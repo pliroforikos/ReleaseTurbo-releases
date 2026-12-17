@@ -70,7 +70,7 @@ cd ReleaseTurbo-<έκδοση>-linux
 3. Διάλεξε έκδοση αριστερά και τσέκαρε τα αρχεία δεξιά.
 4. Πάτα **Λήψη**.
 
-Αναλυτικά: [docs/USAGE.md](docs/USAGE.md).
+Αναλυτικά: [docs/USAGE.md](docs/USAGE.md). Τι άλλαξε σε κάθε έκδοση: [CHANGELOG.md](CHANGELOG.md).
 
 ## Άδεια χρήσης
 
